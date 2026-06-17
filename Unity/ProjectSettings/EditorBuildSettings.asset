@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/HandsControl_Basic_HandTracking_Interaction.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Scenes/HandsControl_Basic_HandTracking.unity
+    guid: a5dc8b20915c5514597f7b3f3754bb29
+  - enabled: 0
+    path: Assets/Scenes/HandsControl_Basic_LeftPostureRightMovement_2Lefts.unity
+    guid: a2a3ab5414b501548acd04fd997e77e4
+  - enabled: 0
+    path: Assets/Scenes/HandsControl_Basic_LeftPostureRightMovement_Correct.unity
+    guid: 49d0c04d800330343bacc86fb5b6959f
+  - enabled: 0
+    path: Assets/Scenes/HandsControl_Buttons_Basic.unity
+    guid: ad737e6545c4a5c49a2a20c62a19d3c9
+  - enabled: 0
+    path: Assets/Scenes/HandsControl_Buttons.unity
+    guid: 13aaf213dcd888b4c913c6b83ef0aac9
+  - enabled: 1
+    path: Assets/Scenes/HandsControl_Mirror.unity
+    guid: c66ff226423db3148a645329b507e5ec
+  - enabled: 0
+    path: Assets/Scenes/HandsControl_Sensor.unity
+    guid: 12d2aac883cb9d140a3dc7df94041e22
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 8303326dc0b465f4aa77a8a8c50eba15, type: 2}
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 56b7ba390dd997245924e6250df3b1af, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: a6e6345533fd26548a44c563d26d362b, type: 2}
+  m_UseUCBPForAssetBundles: 0

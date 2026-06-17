@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>mindrove</id>
+    <version>5.3.0</version>
+    <title>mindrove</title>
+    <authors>MindRove</authors>
+    <owners>MindRove</owners>
+    <licenseUrl>https://github.com/MindRove/MindRoveSDK/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://github.com/MindRove/MindRoveSDK</projectUrl>
+    <description>C# binding to MindRove</description>
+    <releaseNotes>Check MindRove docs for details about this release</releaseNotes>
+    <copyright>Copyright (c) MindRove</copyright>
+    <tags>MindRove EEG EMG BCI</tags>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0" />
+    </dependencies>
+  </metadata>
+</package>
