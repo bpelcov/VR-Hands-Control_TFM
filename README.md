@@ -25,4 +25,4 @@ Supports 4 gestures.
 ---
 
 # For more information
-Control alternatiu de mans virtuals en XR per a la familiarització en pròtesis de membre superior
+Pellicer Coves, B. (2026). Control alternatiu de mans virtuals en XR per a la familiarització en pròtesis de membre superior. https://riunet.upv.es/handle/10251/240460
